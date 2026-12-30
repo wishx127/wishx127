@@ -49,7 +49,11 @@
 <!--START_SECTION:waka-->
 
 ```text
-No activity tracked
+Markdown     58 mins               ░░░░░░░░█████████████████   31.43 %
+TypeScript   38 mins               ░░░░░████████████████████   20.70 %
+JSON         34 mins               ░░░░░████████████████████   18.70 %
+JavaScript   22 mins               ░░░██████████████████████   12.06 %
+YAML         19 mins               ░░░██████████████████████   10.79 %
 ```
 
 <!--END_SECTION:waka-->
